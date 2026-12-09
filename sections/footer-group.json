@@ -4,12 +4,30 @@
   "sections": {
     "footer": {
       "type": "footer",
-      "blocks": {},
-      "block_order": [],
+      "blocks": {
+        "marca": {
+          "type": "text",
+          "settings": {
+            "heading": "Casa Ámbar",
+            "subtext": "<p>Perfumes de autor hechos en México. Fragancias que cuentan tu historia.</p>"
+          }
+        },
+        "enlaces": {
+          "type": "link_list",
+          "settings": {
+            "heading": "Enlaces rápidos",
+            "menu": "footer"
+          }
+        }
+      },
+      "block_order": [
+        "marca",
+        "enlaces"
+      ],
       "settings": {
-        "color_scheme": "scheme-1",
+        "color_scheme": "scheme-3",
         "newsletter_enable": true,
-        "newsletter_heading": "Subscribe to our emails",
+        "newsletter_heading": "Suscríbete a nuestros correos",
         "enable_follow_on_shop": true,
         "show_social": true,
         "enable_country_selector": true,

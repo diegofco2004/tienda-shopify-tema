@@ -1,0 +1,69 @@
+/* Sección "Notas olfativas" de Casa Ámbar.
+   Los colores salen del esquema de color del tema; no hay colores fijos. */
+
+.casa-ambar-notas__inner {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+  text-align: center;
+}
+
+.casa-ambar-notas__heading {
+  margin: 0;
+  letter-spacing: 0.04em;
+}
+
+/* Concentración y contenido, separados por un punto medio */
+.casa-ambar-notas__detalles {
+  margin: 1rem 0 0;
+  font-size: 1.3rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(var(--color-foreground), 0.75);
+}
+
+.casa-ambar-notas__detalles span + span::before {
+  content: '·';
+  margin: 0 0.8rem;
+}
+
+/* Pirámide olfativa: una columna en móvil, en fila en escritorio */
+.casa-ambar-notas__lista {
+  display: flex;
+  flex-direction: column;
+  gap: 2.4rem;
+  margin: 3.2rem auto 0;
+  max-width: 100rem;
+}
+
+.casa-ambar-notas__item {
+  flex: 1 1 0;
+  padding-top: 1.6rem;
+  border-top: 0.1rem solid rgba(var(--color-foreground), 0.2);
+}
+
+.casa-ambar-notas__etiqueta {
+  font-size: 1.2rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(var(--color-foreground), 0.75);
+}
+
+.casa-ambar-notas__valor {
+  margin: 0.8rem 0 0;
+  font-family: var(--font-heading-family);
+  font-weight: var(--font-heading-weight);
+  font-size: 1.8rem;
+  line-height: 1.4;
+}
+
+@media screen and (min-width: 750px) {
+  .casa-ambar-notas__inner {
+    padding-top: 5.6rem;
+    padding-bottom: 5.6rem;
+  }
+
+  .casa-ambar-notas__lista {
+    flex-direction: row;
+    gap: 4rem;
+  }
+}

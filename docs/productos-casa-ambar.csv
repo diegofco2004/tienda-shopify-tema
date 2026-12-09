@@ -1,0 +1,17 @@
+Handle,Title,Body (HTML),Vendor,Type,Tags,Published,Option1 Name,Option1 Value,Variant SKU,Variant Grams,Variant Inventory Tracker,Variant Inventory Qty,Variant Inventory Policy,Variant Fulfillment Service,Variant Price,Variant Compare At Price,Variant Requires Shipping,Variant Taxable,Variant Weight Unit,Gift Card,Status
+ambar-de-medianoche,Ámbar de Medianoche,<p>Una fragancia cálida y envolvente para las noches especiales. El ámbar y la vainilla se funden con un toque especiado de cardamomo.</p>,Casa Ámbar,Perfume,"Eau de Parfum, Oriental, Unisex",TRUE,Tamaño,50 ml,CA-01-50,250,shopify,20,deny,manual,1290.00,,TRUE,TRUE,g,FALSE,active
+ambar-de-medianoche,,,,,,,,100 ml,CA-01-100,400,shopify,15,deny,manual,1890.00,,TRUE,TRUE,g,,
+jardin-de-azahar,Jardín de Azahar,"<p>Luminosa y fresca, inspirada en los naranjos en flor de una mañana de primavera.</p>",Casa Ámbar,Perfume,"Eau de Toilette, Floral, Cítrico",TRUE,Tamaño,50 ml,CA-02-50,250,shopify,20,deny,manual,990.00,,TRUE,TRUE,g,FALSE,active
+jardin-de-azahar,,,,,,,,100 ml,CA-02-100,400,shopify,15,deny,manual,1490.00,,TRUE,TRUE,g,,
+brisa-de-cozumel,Brisa de Cozumel,"<p>El aire salino del Caribe mexicano en una fragancia acuática y ligera, ideal para días de calor.</p>",Casa Ámbar,Perfume,"Eau de Toilette, Acuático, Unisex",TRUE,Tamaño,50 ml,CA-03-50,250,shopify,20,deny,manual,990.00,,TRUE,TRUE,g,FALSE,active
+brisa-de-cozumel,,,,,,,,100 ml,CA-03-100,400,shopify,15,deny,manual,1490.00,,TRUE,TRUE,g,,
+cacao-y-copal,Cacao y Copal,"<p>Un homenaje a los aromas ancestrales de México: cacao tostado, copal y maderas profundas.</p>",Casa Ámbar,Perfume,"Eau de Parfum, Gourmand, Amaderado",TRUE,Tamaño,50 ml,CA-04-50,250,shopify,20,deny,manual,1290.00,,TRUE,TRUE,g,FALSE,active
+cacao-y-copal,,,,,,,,100 ml,CA-04-100,400,shopify,15,deny,manual,1890.00,,TRUE,TRUE,g,,
+lluvia-en-oaxaca,Lluvia en Oaxaca,"<p>El olor a tierra mojada después de la tormenta, con un corazón de iris y un fondo de vetiver.</p>",Casa Ámbar,Perfume,"Eau de Parfum, Verde, Amaderado",TRUE,Tamaño,50 ml,CA-05-50,250,shopify,20,deny,manual,1290.00,,TRUE,TRUE,g,FALSE,active
+lluvia-en-oaxaca,,,,,,,,100 ml,CA-05-100,400,shopify,15,deny,manual,1890.00,,TRUE,TRUE,g,,
+vainilla-de-papantla,Vainilla de Papantla,"<p>Dulce y cremosa, construida alrededor de la vainilla más emblemática de México.</p>",Casa Ámbar,Perfume,"Eau de Parfum, Gourmand, Más vendido",TRUE,Tamaño,50 ml,CA-06-50,250,shopify,20,deny,manual,1290.00,,TRUE,TRUE,g,FALSE,active
+vainilla-de-papantla,,,,,,,,100 ml,CA-06-100,400,shopify,15,deny,manual,1890.00,,TRUE,TRUE,g,,
+agave-nocturno,Agave Nocturno,"<p>Fresca y aromática, con agave, salvia y un fondo de cuero suave para un carácter sofisticado.</p>",Casa Ámbar,Perfume,"Eau de Toilette, Aromático, Amaderado",TRUE,Tamaño,50 ml,CA-07-50,250,shopify,20,deny,manual,990.00,,TRUE,TRUE,g,FALSE,active
+agave-nocturno,,,,,,,,100 ml,CA-07-100,400,shopify,15,deny,manual,1490.00,,TRUE,TRUE,g,,
+rosa-del-desierto,Rosa del Desierto,<p>Nuestra concentración más intensa: una rosa radiante con pimienta rosa y un fondo de almizcle y ámbar.</p>,Casa Ámbar,Perfume,"Extrait de Parfum, Floral, Nuevo",TRUE,Tamaño,50 ml,CA-08-50,250,shopify,20,deny,manual,1690.00,,TRUE,TRUE,g,FALSE,active
+rosa-del-desierto,,,,,,,,100 ml,CA-08-100,400,shopify,15,deny,manual,2490.00,,TRUE,TRUE,g,,

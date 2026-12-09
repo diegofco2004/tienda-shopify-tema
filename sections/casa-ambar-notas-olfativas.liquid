@@ -1,0 +1,97 @@
+{%- liquid
+  assign notas_salida = product.metafields.custom.notas_salida.value
+  assign notas_corazon = product.metafields.custom.notas_corazon.value
+  assign notas_fondo = product.metafields.custom.notas_fondo.value
+  assign concentracion = product.metafields.custom.concentracion.value
+  assign contenido_ml = product.metafields.custom.contenido_ml.value
+
+  assign tiene_notas = false
+  if notas_salida != blank or notas_corazon != blank or notas_fondo != blank
+    assign tiene_notas = true
+  endif
+
+  assign tiene_detalles = false
+  if concentracion != blank or contenido_ml != blank
+    assign tiene_detalles = true
+  endif
+-%}
+
+{%- if tiene_notas or tiene_detalles -%}
+  {{ 'section-casa-ambar-notas-olfativas.css' | asset_url | stylesheet_tag }}
+
+  <div class="casa-ambar-notas color-{{ section.settings.color_scheme }} gradient">
+    <div class="page-width casa-ambar-notas__inner">
+      {%- if section.settings.heading != blank -%}
+        <h2 class="casa-ambar-notas__heading h2">{{ section.settings.heading | escape }}</h2>
+      {%- endif -%}
+
+      {%- if tiene_detalles -%}
+        <p class="casa-ambar-notas__detalles">
+          {%- if concentracion != blank -%}
+            <span>{{ concentracion | escape }}</span>
+          {%- endif -%}
+          {%- if contenido_ml != blank -%}
+            <span>{{ contenido_ml | escape }} ml</span>
+          {%- endif -%}
+        </p>
+      {%- endif -%}
+
+      {%- if tiene_notas -%}
+        <dl class="casa-ambar-notas__lista">
+          {%- if notas_salida != blank -%}
+            <div class="casa-ambar-notas__item">
+              <dt class="casa-ambar-notas__etiqueta">Notas de salida</dt>
+              <dd class="casa-ambar-notas__valor">{{ notas_salida | escape }}</dd>
+            </div>
+          {%- endif -%}
+          {%- if notas_corazon != blank -%}
+            <div class="casa-ambar-notas__item">
+              <dt class="casa-ambar-notas__etiqueta">Notas de corazón</dt>
+              <dd class="casa-ambar-notas__valor">{{ notas_corazon | escape }}</dd>
+            </div>
+          {%- endif -%}
+          {%- if notas_fondo != blank -%}
+            <div class="casa-ambar-notas__item">
+              <dt class="casa-ambar-notas__etiqueta">Notas de fondo</dt>
+              <dd class="casa-ambar-notas__valor">{{ notas_fondo | escape }}</dd>
+            </div>
+          {%- endif -%}
+        </dl>
+      {%- endif -%}
+    </div>
+  </div>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Notas olfativas",
+  "tag": "section",
+  "class": "section",
+  "enabled_on": {
+    "templates": ["product"]
+  },
+  "settings": [
+    {
+      "type": "paragraph",
+      "content": "Muestra los metafields custom.notas_salida, notas_corazon, notas_fondo, concentracion y contenido_ml del producto. Si el producto no tiene ninguno, la sección no se muestra."
+    },
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Título",
+      "default": "Notas olfativas"
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "Esquema de color",
+      "default": "scheme-2"
+    }
+  ],
+  "presets": [
+    {
+      "name": "Notas olfativas"
+    }
+  ]
+}
+{% endschema %}
