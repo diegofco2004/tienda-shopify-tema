@@ -52,19 +52,29 @@
       "blocks": {
         "producto_1": {
           "type": "producto",
-          "settings": {}
+          "settings": {
+            "product": "vainilla-de-papantla",
+            "badge": "Más vendido"
+          }
         },
         "producto_2": {
           "type": "producto",
-          "settings": {}
+          "settings": {
+            "product": "rosa-del-desierto",
+            "badge": "Nuevo"
+          }
         },
         "producto_3": {
           "type": "producto",
-          "settings": {}
+          "settings": {
+            "product": "ambar-de-medianoche"
+          }
         },
         "producto_4": {
           "type": "producto",
-          "settings": {}
+          "settings": {
+            "product": "lluvia-en-oaxaca"
+          }
         }
       },
       "block_order": [

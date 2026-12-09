@@ -18,7 +18,7 @@ Tema de Shopify para **Casa Ámbar**, una marca **ficticia** de perfumes en Méx
   - Muestra un placeholder cuando el bloque todavía no tiene producto.
   - Cuadrícula responsive en CSS puro, sin JavaScript. El número de columnas pasa de Liquid a CSS con una variable CSS.
 - **Sección "Notas olfativas"** (`sections/casa-ambar-notas-olfativas.liquid`)
-  - En la página de producto, muestra las notas de salida, corazón y fondo, la concentración y el contenido, leídos de **metafields** del producto (`custom.*`).
+  - En la página de producto, muestra las notas de salida, corazón y fondo, y la concentración, leídas de **metafields** del producto (`custom.*`).
   - Solo muestra los datos que existen. Si el producto no tiene ninguno, no imprime nada.
 - **Home personalizada** (`templates/index.json`): barra de anuncios, banner principal, productos destacados, "Por qué Casa Ámbar", historia de la marca y newsletter, todo en español.
 - **Identidad visual**: esquemas de color en marfil, ámbar y casi negro con contraste WCAG AA, y carrito en panel lateral.
