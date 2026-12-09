@@ -6,16 +6,23 @@
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "Browse our latest products",
+            "heading": "Fragancias que cuentan tu historia",
             "heading_size": "h0"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "Perfumes de autor creados en México con ingredientes seleccionados, para acompañarte en cada momento.",
+            "text_style": "subtitle"
           }
         },
         "button": {
           "type": "buttons",
           "settings": {
-            "button_label_1": "Shop all",
+            "button_label_1": "Ver colección",
             "button_link_1": "shopify://collections/all",
-            "button_style_secondary_1": true,
+            "button_style_secondary_1": false,
             "button_label_2": "",
             "button_link_2": "",
             "button_style_secondary_2": false
@@ -24,12 +31,13 @@
       },
       "block_order": [
         "heading",
+        "text",
         "button"
       ],
       "settings": {
-        "image_overlay_opacity": 40,
+        "image_overlay_opacity": 30,
         "image_height": "large",
-        "desktop_content_position": "bottom-center",
+        "desktop_content_position": "middle-center",
         "show_text_box": false,
         "image_behavior": "none",
         "desktop_content_alignment": "center",
@@ -73,38 +81,136 @@
         "color_scheme": "scheme-1"
       }
     },
-    "featured_collection": {
-      "type": "featured-collection",
+    "por_que_casa_ambar": {
+      "type": "multicolumn",
+      "blocks": {
+        "calidad": {
+          "type": "column",
+          "settings": {
+            "title": "Ingredientes de calidad",
+            "text": "<p>Seleccionamos esencias y aceites de alta pureza para crear fragancias con carácter y equilibrio.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "duracion": {
+          "type": "column",
+          "settings": {
+            "title": "Larga duración",
+            "text": "<p>Nuestras concentraciones están pensadas para acompañarte durante todo el día, de la mañana a la noche.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "envio": {
+          "type": "column",
+          "settings": {
+            "title": "Envío a todo México",
+            "text": "<p>Recibe tu perfume en cualquier estado de la República, bien protegido y listo para regalar.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "calidad",
+        "duracion",
+        "envio"
+      ],
       "settings": {
-        "title": "Featured products",
+        "title": "Por qué Casa Ámbar",
         "heading_size": "h2",
-        "description": "",
-        "show_description": false,
-        "description_style": "body",
-        "collection": "all",
-        "products_to_show": 8,
-        "columns_desktop": 4,
-        "color_scheme": "scheme-1",
-        "full_width": false,
-        "show_view_all": true,
-        "view_all_style": "solid",
-        "enable_desktop_slider": false,
-        "swipe_on_mobile": false,
+        "image_width": "full",
         "image_ratio": "adapt",
-        "image_shape": "default",
-        "show_secondary_image": true,
-        "show_vendor": false,
-        "show_rating": false,
-        "quick_add": "none",
-        "columns_mobile": "2",
-        "padding_top": 44,
-        "padding_bottom": 36
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 3,
+        "column_alignment": "center",
+        "background_style": "none",
+        "color_scheme": "scheme-2",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 52,
+        "padding_bottom": 52
+      }
+    },
+    "historia": {
+      "type": "rich-text",
+      "blocks": {
+        "caption": {
+          "type": "caption",
+          "settings": {
+            "caption": "Nuestra historia",
+            "text_style": "caption-with-letter-spacing",
+            "text_size": "medium"
+          }
+        },
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Nacimos de una pasión por los aromas",
+            "heading_size": "h1"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Casa Ámbar nació en un pequeño taller de Guadalajara, donde dos amigos comenzaron a mezclar esencias inspiradas en los paisajes y mercados de México. Hoy creamos fragancias de autor en lotes pequeños, cuidando cada detalle de la botella a la última nota.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "caption",
+        "heading",
+        "text"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-1",
+        "full_width": true,
+        "padding_top": 52,
+        "padding_bottom": 52
+      }
+    },
+    "newsletter": {
+      "type": "newsletter",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Únete al club Casa Ámbar",
+            "heading_size": "h2"
+          }
+        },
+        "paragraph": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Recibe antes que nadie nuestros lanzamientos, ediciones limitadas y promociones exclusivas.</p>"
+          }
+        },
+        "email_form": {
+          "type": "email_form"
+        }
+      },
+      "block_order": [
+        "heading",
+        "paragraph",
+        "email_form"
+      ],
+      "settings": {
+        "color_scheme": "scheme-4",
+        "full_width": true,
+        "padding_top": 52,
+        "padding_bottom": 52
       }
     }
   },
   "order": [
     "image_banner",
     "casa_ambar_productos_destacados",
-    "featured_collection"
+    "por_que_casa_ambar",
+    "historia",
+    "newsletter"
   ]
 }
