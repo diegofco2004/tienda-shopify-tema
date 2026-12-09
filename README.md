@@ -6,6 +6,15 @@ Tema de Shopify para **Casa Ámbar**, una marca **ficticia** de perfumes en Méx
 
 ![Página de inicio de Casa Ámbar en escritorio](docs/capturas/home-escritorio.jpg)
 
+## Vista previa
+
+La tienda vive en una tienda de desarrollo de Shopify, que siempre pide contraseña.
+
+1. Entra a [casa-ambar-xzylbdhf.myshopify.com](https://casa-ambar-xzylbdhf.myshopify.com) con la contraseña **`yeonto`**.
+2. Ya dentro, abre la [vista previa del tema](https://casa-ambar-xzylbdhf.myshopify.com/?preview_theme_id=193170768157).
+
+Hay que hacerlo en ese orden: al escribir la contraseña, Shopify redirige al inicio y se pierde el parámetro de la vista previa.
+
 ## Funcionalidades propias
 
 - **Sección "Productos destacados"** (`sections/casa-ambar-productos-destacados.liquid`)
@@ -37,6 +46,20 @@ Tema de Shopify para **Casa Ámbar**, una marca **ficticia** de perfumes en Méx
 **Sección "Notas olfativas"**, alimentada por metafields del producto.
 
 ![Sección Notas olfativas con datos de metafields](docs/capturas/notas-olfativas.jpg)
+
+## Rendimiento
+
+Medido con Lighthouse 13.5.0 desde Chrome DevTools, en ventana de incógnito (sin extensiones), el 8 de diciembre de 2026.
+
+- **Móvil** (Moto G Power emulado, 4G lento): Performance 97–100, Accessibility 93, Best Practices 100, SEO 100.
+- **Escritorio**: Performance 100, Accessibility 93, Best Practices 100, SEO 100.
+
+Notas:
+
+- En móvil corrí la prueba dos veces y Performance dio 97 y 100. Lighthouse varía un poco entre corridas, por eso lo reporto como rango.
+- Métricas de la corrida móvil: First Contentful Paint 1.0 s, Largest Contentful Paint 1.9 s, Total Blocking Time 180 ms y Cumulative Layout Shift 0.
+- Las imágenes se optimizaron antes de subirlas (resolución y peso), lo que ayuda al LCP del banner.
+- SEO pasó de 92 a 100 al agregar el título y la meta descripción de la página de inicio en el admin de Shopify.
 
 ## Stack
 
