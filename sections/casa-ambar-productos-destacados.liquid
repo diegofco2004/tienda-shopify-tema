@@ -1,0 +1,156 @@
+{{ 'section-casa-ambar-productos-destacados.css' | asset_url | stylesheet_tag }}
+
+{%- liquid
+  assign columns = section.settings.columns_desktop
+  assign image_max_width = settings.page_width | minus: 100 | divided_by: columns
+-%}
+
+<section
+  class="casa-ambar-destacados color-{{ section.settings.color_scheme }} gradient"
+  style="--casa-ambar-columns: {{ columns }};"
+>
+  <div class="page-width casa-ambar-destacados__inner">
+    {%- if section.settings.heading != blank or section.settings.subheading != blank -%}
+      <div class="casa-ambar-destacados__header">
+        {%- if section.settings.heading != blank -%}
+          <h2 class="casa-ambar-destacados__heading h2">{{ section.settings.heading | escape }}</h2>
+        {%- endif -%}
+        {%- if section.settings.subheading != blank -%}
+          <p class="casa-ambar-destacados__subheading">{{ section.settings.subheading | escape }}</p>
+        {%- endif -%}
+      </div>
+    {%- endif -%}
+
+    <ul class="casa-ambar-destacados__grid" role="list">
+      {%- for block in section.blocks -%}
+        {%- assign product = block.settings.product -%}
+        <li class="casa-ambar-destacados__item" {{ block.shopify_attributes }}>
+          <article class="casa-ambar-card">
+            <div class="casa-ambar-card__media">
+              {%- if product != blank and product.featured_image != blank -%}
+                {%- liquid
+                  assign image_alt = product.featured_image.alt | default: product.title | escape
+                  capture image_sizes
+                    echo '(min-width: 990px) min(calc((100vw - 10rem) / ' | append: columns | append: '), ' | append: image_max_width | append: 'px), calc(50vw - 2.5rem)'
+                  endcapture
+                -%}
+                {{
+                  product.featured_image
+                  | image_url: width: 1420
+                  | image_tag:
+                    widths: '275, 360, 550, 720, 1100, 1420',
+                    sizes: image_sizes,
+                    loading: 'lazy',
+                    class: 'casa-ambar-card__image',
+                    alt: image_alt
+                }}
+              {%- else -%}
+                {%- assign placeholder_index = forloop.index0 | modulo: 6 | plus: 1 -%}
+                {{ 'product-' | append: placeholder_index | placeholder_svg_tag: 'casa-ambar-card__placeholder placeholder-svg' }}
+              {%- endif -%}
+
+              {%- if block.settings.badge != blank -%}
+                <span class="casa-ambar-card__badge">{{ block.settings.badge | escape }}</span>
+              {%- endif -%}
+            </div>
+
+            <div class="casa-ambar-card__info">
+              {%- if product != blank -%}
+                <h3 class="casa-ambar-card__title">
+                  <a href="{{ product.url }}" class="casa-ambar-card__link full-unstyled-link">
+                    {{- product.title | escape -}}
+                  </a>
+                </h3>
+                {%- if section.settings.show_price -%}
+                  <p class="casa-ambar-card__price">
+                    {%- if product.price_varies -%}
+                      Desde {{ product.price_min | money }}
+                    {%- else -%}
+                      {{ product.price | money }}
+                    {%- endif -%}
+                  </p>
+                {%- endif -%}
+              {%- else -%}
+                <h3 class="casa-ambar-card__title casa-ambar-card__title--placeholder">Producto de ejemplo</h3>
+              {%- endif -%}
+            </div>
+          </article>
+        </li>
+      {%- endfor -%}
+    </ul>
+  </div>
+</section>
+
+{% schema %}
+{
+  "name": "Productos destacados",
+  "tag": "div",
+  "class": "section",
+  "max_blocks": 8,
+  "settings": [
+    {
+      "type": "text",
+      "id": "heading",
+      "label": "Título",
+      "default": "Nuestros favoritos"
+    },
+    {
+      "type": "text",
+      "id": "subheading",
+      "label": "Subtítulo (opcional)",
+      "default": "Fragancias seleccionadas para cada momento"
+    },
+    {
+      "type": "range",
+      "id": "columns_desktop",
+      "label": "Columnas en escritorio",
+      "min": 2,
+      "max": 4,
+      "step": 1,
+      "default": 4
+    },
+    {
+      "type": "checkbox",
+      "id": "show_price",
+      "label": "Mostrar precio",
+      "default": true
+    },
+    {
+      "type": "color_scheme",
+      "id": "color_scheme",
+      "label": "Esquema de color",
+      "default": "scheme-1"
+    }
+  ],
+  "blocks": [
+    {
+      "type": "producto",
+      "name": "Producto",
+      "settings": [
+        {
+          "type": "product",
+          "id": "product",
+          "label": "Producto"
+        },
+        {
+          "type": "text",
+          "id": "badge",
+          "label": "Etiqueta (opcional)",
+          "info": "Por ejemplo: \"Nuevo\" o \"Más vendido\""
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Productos destacados",
+      "blocks": [
+        { "type": "producto" },
+        { "type": "producto" },
+        { "type": "producto" },
+        { "type": "producto" }
+      ]
+    }
+  ]
+}
+{% endschema %}
