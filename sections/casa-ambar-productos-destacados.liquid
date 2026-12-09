@@ -62,11 +62,19 @@
                   </a>
                 </h3>
                 {%- if section.settings.show_price -%}
+                  {%- liquid
+                    # Mismo formato de precio que Dawn: con código de moneda si está activo en el tema
+                    if settings.currency_code_enabled
+                      assign precio_min = product.price_min | money_with_currency
+                    else
+                      assign precio_min = product.price_min | money
+                    endif
+                  -%}
                   <p class="casa-ambar-card__price">
                     {%- if product.price_varies -%}
-                      Desde {{ product.price_min | money }}
+                      {{- 'products.product.price.from_price_html' | t: price: precio_min -}}
                     {%- else -%}
-                      {{ product.price | money }}
+                      {{- precio_min -}}
                     {%- endif -%}
                   </p>
                 {%- endif -%}

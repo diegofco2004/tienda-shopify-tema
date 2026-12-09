@@ -4,11 +4,7 @@
 
 Tema de Shopify para **Casa Ámbar**, una marca **ficticia** de perfumes en México. Es un proyecto de portafolio basado en [Dawn](https://github.com/Shopify/dawn) (versión 16.2.0), el tema de referencia de Shopify, al que agregué secciones propias, una home personalizada y un flujo de integración continua.
 
-**Vista previa:** [LINK DE PREVIEW]
-
-[CAPTURA: home escritorio]
-
-[CAPTURA: home móvil]
+![Página de inicio de Casa Ámbar en escritorio](docs/capturas/home-escritorio.jpg)
 
 ## Funcionalidades propias
 
@@ -24,9 +20,23 @@ Tema de Shopify para **Casa Ámbar**, una marca **ficticia** de perfumes en Méx
 - **Identidad visual**: esquemas de color en marfil, ámbar y casi negro con contraste WCAG AA, y carrito en panel lateral.
 - **CI con Theme Check** (`.github/workflows/theme-check.yml`): GitHub Actions corre `shopify theme check` en cada pull request y en cada push a `main`. Falla si hay errores.
 
-[CAPTURA: editor de temas]
+### Capturas
 
-[CAPTURA: página de producto]
+**Sección "Productos destacados" en la home.** Los productos y las etiquetas se eligen con bloques desde el editor de temas.
+
+![Sección Nuestros favoritos](docs/capturas/nuestros-favoritos.jpg)
+
+**La misma sección en el editor de temas**, con sus ajustes (título, subtítulo, columnas, precio y esquema de color).
+
+![Editor de temas con la sección Productos destacados](docs/capturas/editor-seccion.jpg)
+
+**Página de producto.**
+
+![Página de producto Rosa del Desierto](docs/capturas/producto.jpg)
+
+**Sección "Notas olfativas"**, alimentada por metafields del producto.
+
+![Sección Notas olfativas con datos de metafields](docs/capturas/notas-olfativas.jpg)
 
 ## Stack
 
@@ -79,3 +89,4 @@ Desarrollé el proyecto con **Claude Code** como asistente de programación, jun
 - Basado en [Dawn](https://github.com/Shopify/dawn) de Shopify.
 - Copyright (c) 2021-present Shopify Inc. Consulta [LICENSE](/LICENSE.md) para más detalles.
 - Casa Ámbar y sus productos son ficticios.
+- Las imágenes del banner y de los productos fueron generadas con IA (Gemini) y optimizadas para web (1600 × 2000 px, ~250 KB cada una).
